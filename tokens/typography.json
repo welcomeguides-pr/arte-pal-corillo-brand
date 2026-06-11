@@ -1,0 +1,49 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "meta": {
+    "brand": "Arte Pal' Corrillo",
+    "version": "1.0.0",
+    "description": "Tipografías extraídas del sitio web. Sistema de 3 fuentes: display editorial, cuerpo limpio, y acento manuscrito."
+  },
+  "typography": {
+    "heading": {
+      "$value": "Bricolage Grotesque",
+      "$type": "fontFamily",
+      "$name": "Bricolage Grotesque",
+      "$description": "Fuente principal de titulares y display. Variable grotesque con gran expresividad. Comunica modernidad editorial con carácter artístico. Pesos recomendados: 700–800. Fuente: Google Fonts.",
+      "google_fonts_url": "https://fonts.google.com/specimen/Bricolage+Grotesque",
+      "weights": [400, 500, 600, 700, 800],
+      "usage": ["h1", "h2", "h3", "display", "logo-text", "section-titles"]
+    },
+    "body": {
+      "$value": "Plus Jakarta Sans",
+      "$type": "fontFamily",
+      "$name": "Plus Jakarta Sans",
+      "$description": "Fuente de cuerpo y UI. Geométrica sans-serif, limpia y altamente legible. Equilibra la expresividad de Bricolage con profesionalismo. Pesos recomendados: 400–600. Fuente: Google Fonts.",
+      "google_fonts_url": "https://fonts.google.com/specimen/Plus+Jakarta+Sans",
+      "weights": [300, 400, 500, 600, 700],
+      "usage": ["body", "paragraphs", "labels", "buttons", "navigation", "forms"]
+    },
+    "accent": {
+      "$value": "Caveat",
+      "$type": "fontFamily",
+      "$name": "Caveat",
+      "$description": "Fuente de acento manuscrita. Aporta el toque artístico, juvenil y personal de la marca. Úsala con moderación para: citas, taglines, precios especiales, notas y elementos decorativos. Fuente: Google Fonts.",
+      "google_fonts_url": "https://fonts.google.com/specimen/Caveat",
+      "weights": [400, 500, 600, 700],
+      "usage": ["quotes", "taglines", "price-callouts", "handwritten-notes", "decorative-text"]
+    }
+  },
+  "scale": {
+    "xs":   { "$value": "12px", "$type": "dimension" },
+    "sm":   { "$value": "14px", "$type": "dimension" },
+    "base": { "$value": "16px", "$type": "dimension" },
+    "md":   { "$value": "18px", "$type": "dimension" },
+    "lg":   { "$value": "22px", "$type": "dimension" },
+    "xl":   { "$value": "28px", "$type": "dimension" },
+    "2xl":  { "$value": "36px", "$type": "dimension" },
+    "3xl":  { "$value": "48px", "$type": "dimension" },
+    "4xl":  { "$value": "64px", "$type": "dimension" }
+  },
+  "google_fonts_import": "@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Caveat:wght@400;500;600;700&display=swap');"
+}

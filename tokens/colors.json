@@ -1,0 +1,76 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "meta": {
+    "brand": "Arte Pal' Corrillo",
+    "version": "1.0.0",
+    "description": "Color tokens extraídos de la página web oficial. Paleta tropical, alegre y profesional."
+  },
+  "color": {
+    "primary": {
+      "$value": "#FF5E7A",
+      "$type": "color",
+      "$name": "Coral Rosa",
+      "$description": "Color principal de marca. Usado en botones CTA, badges, y elementos destacados. Transmite energía, alegría y pasión por el arte."
+    },
+    "background": {
+      "$value": "#FFF4E6",
+      "$type": "color",
+      "$name": "Crema Tropical",
+      "$description": "Fondo principal. Cálido, acogedor, tropical. Evoca papel lienzo y luz del Caribe."
+    },
+    "text": {
+      "$value": "#1C2B33",
+      "$type": "color",
+      "$name": "Noche Marina",
+      "$description": "Color de texto principal. Marino profundo con tinte frío. Profesional y legible. Aporta peso y seriedad al arte."
+    },
+    "surface": {
+      "$value": "#FBEFF6",
+      "$type": "color",
+      "$name": "Rosa Suave",
+      "$description": "Fondo de tarjetas y superficies secundarias. Blush delicado que complementa el coral sin competir."
+    },
+    "accent-teal": {
+      "$value": "#13A799",
+      "$type": "color",
+      "$name": "Verde Mar",
+      "$description": "Acento tropical. Evoca el mar del Caribe. Usado en elementos decorativos y highlights secundarios."
+    },
+    "accent-amber": {
+      "$value": "#FFB020",
+      "$type": "color",
+      "$name": "Ámbar Sol",
+      "$description": "Acento cálido secundario. Evoca luz solar y arena. Usado en badges, etiquetas y elementos destacados."
+    },
+    "whatsapp": {
+      "$value": "#25D366",
+      "$type": "color",
+      "$name": "WhatsApp Verde",
+      "$description": "Verde oficial de WhatsApp para el botón de reservas directas."
+    },
+    "text-muted": {
+      "$value": "#5C6B72",
+      "$type": "color",
+      "$name": "Gris Marino",
+      "$description": "Texto secundario y placeholders. Derivado del color de texto principal."
+    },
+    "white": {
+      "$value": "#FFFFFF",
+      "$type": "color",
+      "$name": "Blanco",
+      "$description": "Texto sobre fondos de color, iconos."
+    },
+    "primary-dark": {
+      "$value": "#C92F6A",
+      "$type": "color",
+      "$name": "Coral Oscuro",
+      "$description": "Variante oscura del primary para hover states y énfasis."
+    },
+    "primary-light": {
+      "$value": "#FF6E8A",
+      "$type": "color",
+      "$name": "Coral Claro",
+      "$description": "Variante clara del primary para estados activos y highlights."
+    }
+  }
+}
